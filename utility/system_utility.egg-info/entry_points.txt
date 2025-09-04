@@ -1,0 +1,2 @@
+[console_scripts]
+system-utility = utility.cli:main

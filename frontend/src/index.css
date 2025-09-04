@@ -1,0 +1,93 @@
+/* Center auth-container on page for login */
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f6f9fc; /* light background similar to screenshot */
+}
+
+/* Login box */
+.auth-container {
+  background: white;
+  padding: 2rem 2.5rem; /* slightly smaller horizontal padding */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  width: 380px; /* slightly wider for better input appearance */
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Login heading */
+.auth-container h1 {
+  margin-bottom: 1.5rem;
+  color: #333333; /* dark grey for heading */
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+/* Auth form inputs */
+.auth-form input {
+  padding: 0.6rem 0.75rem; /* slightly taller inputs */
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  transition: border-color 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Focus state for inputs */
+.auth-form input:focus {
+  border-color: #4366f2; /* blue color matching login button */
+  outline: none;
+}
+
+/* Login button styles */
+.auth-form button {
+  margin-top: 1rem;
+  padding: 0.75rem 0;
+  background-color: #4366f2; /* blue from screenshot */
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+  font-size: 1rem;
+}
+
+.auth-form button:hover:not(:disabled) {
+  background-color: #3351c1; /* darker blue on hover */
+}
+
+/* Remove label margin to align inputs properly */
+.auth-form label {
+  display: none; /* hiding labels as placeholders are used */
+}
+
+/* Error and success messages */
+.error-msg {
+  color: #e74c3c;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.success-msg {
+  color: #27ae60;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+/* Page background */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f9fc; /* lighter background for page */
+  color: #333;
+}

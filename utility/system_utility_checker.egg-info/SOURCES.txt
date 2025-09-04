@@ -1,0 +1,16 @@
+setup.py
+checks/__init__.py
+checks/antivirus.py
+checks/disk.py
+checks/sleep.py
+checks/updates.py
+core/__init__.py
+core/ensure_admin.py
+system_utility_checker.egg-info/PKG-INFO
+system_utility_checker.egg-info/SOURCES.txt
+system_utility_checker.egg-info/dependency_links.txt
+system_utility_checker.egg-info/entry_points.txt
+system_utility_checker.egg-info/requires.txt
+system_utility_checker.egg-info/top_level.txt
+utils/__init__.py
+utils/machine_id.py
